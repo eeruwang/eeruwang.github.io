@@ -1,5 +1,16 @@
 window.REPOS = [
   {
+    "name": "diary-fedify",
+    "description": "혼자 쓰는 일기 블로그. Fedify와 Cloudflare Workers 위의 ActivityPub, 블루스카이 연결",
+    "date": "2026-12-17",
+    "stars": 0,
+    "commits": 4,
+    "lang": "TypeScript",
+    "private": true,
+    "url": null,
+    "live": null
+  },
+  {
     "name": "bookclub",
     "description": null,
     "date": "2026-11-03",
@@ -48,7 +59,7 @@ window.REPOS = [
     "description": null,
     "date": "2026-07-31",
     "stars": 0,
-    "commits": 1388,
+    "commits": 1390,
     "lang": "TypeScript",
     "private": false,
     "url": "https://github.com/eeruwang/loggia",
